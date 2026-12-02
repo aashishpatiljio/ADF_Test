@@ -8,12 +8,6 @@
 		"LS_CSV_BLOB_RetailMart_connectionString": {
 			"value": ""
 		},
-		"LS_CSV_CSV_ADLS_RetailMart_accountKey": {
-			"value": ""
-		},
-		"LS_CSV_CSV_ADLS_RetailMart_properties_typeProperties_url": {
-			"value": "https://adlsdevretailmart526.dfs.core.windows.net/"
-		},
 		"containerUri": {
 			"value": ""
 		},
